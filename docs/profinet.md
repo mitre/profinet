@@ -2,7 +2,7 @@
 Profinet Protocol Threat Emulation Tooling
 
 v1.0 released 8 Dec 2023 <br>
-Mapped to ATT&CK for ICS [v14](https://attack.mitre.org/resources/updates/updates-october-2023/)
+Mapped to ATT&CK for ICS [v20](https://attack.mitre.org/resources/updates/updates-october-2026/)
 
 ## Overview
 The Profinet plugin provides __7__ unique abilities specific to the Profinet protocol. This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. The specification for the Profinet protocol is available for purchase from [profibus.com](https://www.profibus.com/download/profinet-specification).
@@ -13,7 +13,7 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the Profi
 
 |Discovery|Impair Process Control|
 |:--|:--|
-|Remote System Information Discovery|Unauthorized Command Message|
+|Remote System Information Discovery|Command Message|
 Remote System Discovery| |
 
 ### Ability Overview Tables
@@ -30,9 +30,9 @@ The following table(s) list each plugin ability by their corresponding tactic.
 #### Impair Process Control Abilities
 |Name|Tactic|Technique|Technique ID|
 |:--|:--|:--|:--|
-|[Profinet DCP Set-Name](#profinet-dcp-set-name)|Impair Process Control|Unauthorized Command Message|T0855|
-|[Profinet DCP Signal](#profinet-dcp-signal)|Impair Process Control|Unauthorized Command Message|T0855|
-|[Profinet DCP Set-IP](#profinet-dcp-set-ip)|Impair Process Control|Unauthorized Command Message|T0855|
+|[Profinet DCP Set-Name](#profinet-dcp-set-name)|Impair Process Control|Command Message|T1692.001|
+|[Profinet DCP Signal](#profinet-dcp-signal)|Impair Process Control|Command Message|T1692.001|
+|[Profinet DCP Set-IP](#profinet-dcp-set-ip)|Impair Process Control|Command Message|T1692.001|
 
 
 ## Architecture

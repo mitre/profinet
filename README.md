@@ -1,6 +1,6 @@
 # MITRE Caldera™ for OT plugin: Profinet
 
-A [Caldera for OT](https://github.com/mitre/caldera-ot) plugin supplying [Apache Caldera™](https://github.com/apache/caldera) with Profinet protocol TTPs mapped to MITRE ATT&CK® for ICS [v14](https://attack.mitre.org/resources/updates/updates-october-2023/). This is part of a series of plugins that provide added threat emulation capability for Operational Technology (OT) environments.
+A [Caldera for OT](https://github.com/mitre/caldera-ot) plugin supplying [Apache Caldera™](https://github.com/apache/caldera) with Profinet protocol TTPs mapped to MITRE ATT&CK® for ICS [v20](https://attack.mitre.org/resources/updates/updates-october-2026/). This is part of a series of plugins that provide added threat emulation capability for Operational Technology (OT) environments.
 
 Currently this plugin provides coverage for functions within the __Profinet Discovery and Basic Configuration Protocol__ (DCP) service. DCP supports configuration of Profinet devices via link-layer communications. Profinet devices typically use DCP on system start-up to identify network addresses of target endpoints.
 

@@ -9,8 +9,8 @@
     Request target device specified by MAC address to flash its LEDs for local identification.     
   tactic: impair-process-control
   technique:
-    attack_id: T0855
-    name: 'Unauthorized Command Message'
+    attack_id: T1692.001
+    name: 'Command Message'
   repeatable: True
   platforms:
     linux:
