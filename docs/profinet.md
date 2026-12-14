@@ -2,7 +2,7 @@
 Profinet Protocol Threat Emulation Tooling
 
 v1.0 released 8 Dec 2023 <br>
-Mapped to ATT&CK for ICS [v14](https://attack.mitre.org/resources/updates/updates-october-2023/)
+Mapped to ATT&CK for ICS [v20](https://attack.mitre.org/resources/updates/updates-october-2026/)
 
 ## Overview
 The Profinet plugin provides __7__ unique abilities specific to the Profinet protocol. This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. The specification for the Profinet protocol is available for purchase from [profibus.com](https://www.profibus.com/download/profinet-specification).
