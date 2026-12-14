@@ -1,7 +1,7 @@
 # Profinet
 Profinet Protocol Threat Emulation Tooling
 
-v1.0 released 8 Dec 2023 <br>
+v1.1.1 released 14 Dec 2026 <br>
 Mapped to ATT&CK for ICS [v20](https://attack.mitre.org/resources/updates/updates-october-2026/)
 
 ## Overview
@@ -14,7 +14,7 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the Profi
 |Discovery|Impair Process Control|
 |:--|:--|
 |Remote System Information Discovery|Command Message|
-Remote System Discovery| |
+|Remote System Discovery| |
 
 ### Ability Overview Tables
 The following table(s) list each plugin ability by their corresponding tactic.
